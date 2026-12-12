@@ -1,4 +1,4 @@
-# ticket-api
+# ticket-backend
 
 API de venda de ingressos com Java, Spring Boot e PostgreSQL.
 
@@ -40,8 +40,8 @@ Não é preciso instalar o Maven nem o PostgreSQL. O projeto usa o Maven Wrapper
 ### 2. Clone o repositório
 
 ```bash
-git clone https://github.com/seuusuario/ticket-api.git
-cd ticket-api
+git clone https://github.com/pmiguell/ticket-backend.git
+cd ticket-backend
 ```
 
 ### 3. Inicie a aplicação
