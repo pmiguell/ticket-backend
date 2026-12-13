@@ -31,7 +31,7 @@ CREATE TABLE reservations (
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
--- só uma reserva ativa por lugar
+-- only one active reservation per location
 CREATE UNIQUE INDEX uq_active_reservation_per_seat
     ON reservations (seat_id)
     WHERE status IN ('PENDING', 'PAID');
