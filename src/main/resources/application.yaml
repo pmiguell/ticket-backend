@@ -1,3 +1,6 @@
 spring:
   application:
     name: ticket-api
+  jpa:
+    hibernate:
+      ddl-auto: validate
